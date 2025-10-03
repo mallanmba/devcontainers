@@ -1,0 +1,42 @@
+repositories:
+  # public version before we forked
+  OGRECave/ogre:
+    type: git
+    url: https://github.com/jacobperron/ogre.git
+    version: 11c81b64d843941245fff55eb00a7ad8a5700f80
+  gazebo:
+    type: git
+    url: https://github.com/osrf/gazebo
+    version: gazebo11
+  ign-cmake:
+    type: git
+    url: https://github.com/gazebosim/gz-cmake
+    version: ign-cmake2
+  ign-common:
+    type: git
+    url: https://github.com/gazebosim/gz-common
+    version: ign-common3
+  ign-fuel-tools:
+    type: git
+    url: https://github.com/gazebosim/gz-fuel-tools
+    version: ign-fuel-tools4
+  ign-math:
+    type: git
+    url: https://github.com/gazebosim/gz-math
+    version: ign-math6
+  ign-msgs:
+    type: git
+    url: https://github.com/gazebosim/gz-msgs
+    version: ign-msgs5
+  ign-transport:
+    type: git
+    url: https://github.com/gazebosim/gz-transport
+    version: ign-transport8
+  sdformat:
+    type: git
+    url: https://github.com/gazebosim/sdformat
+    version: sdf9
+  ignition/ignition_tools:
+    type: git
+    url: https://github.com/gazebosim/gz-tools.git
+    version: ign-tools1

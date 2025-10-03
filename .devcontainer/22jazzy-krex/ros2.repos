@@ -1,0 +1,746 @@
+#
+# https://raw.githubusercontent.com/ros2/ros2/jazzy/ros2.repos
+# Downloaded 6/10/2025
+#   - 07/14/2025 : changed branch of urdfdom and urdfdom_headers to 'jazzy'
+#
+repositories:
+  ament/ament_cmake:
+    type: git
+    url: https://github.com/ament/ament_cmake.git
+    version: jazzy
+  ament/ament_index:
+    type: git
+    url: https://github.com/ament/ament_index.git
+    version: jazzy
+  ament/ament_lint:
+    type: git
+    url: https://github.com/ament/ament_lint.git
+    version: jazzy
+  ament/ament_package:
+    type: git
+    url: https://github.com/ament/ament_package.git
+    version: jazzy
+  ament/google_benchmark_vendor:
+    type: git
+    url: https://github.com/ament/google_benchmark_vendor.git
+    version: jazzy
+  ament/googletest:
+    type: git
+    url: https://github.com/ament/googletest.git
+    version: jazzy
+  ament/uncrustify_vendor:
+    type: git
+    url: https://github.com/ament/uncrustify_vendor.git
+    version: jazzy
+  eProsima/Fast-CDR:
+    type: git
+    url: https://github.com/eProsima/Fast-CDR.git
+    version: 2.2.x
+  eProsima/Fast-DDS:
+    type: git
+    url: https://github.com/eProsima/Fast-DDS.git
+    version: 2.14.x
+  eProsima/foonathan_memory_vendor:
+    type: git
+    url: https://github.com/eProsima/foonathan_memory_vendor.git
+    version: master
+  eclipse-cyclonedds/cyclonedds:
+    type: git
+    url: https://github.com/eclipse-cyclonedds/cyclonedds.git
+    version: releases/0.10.x
+  eclipse-iceoryx/iceoryx:
+    type: git
+    url: https://github.com/eclipse-iceoryx/iceoryx.git
+    version: release_2.0
+  gazebo-release/gz_cmake_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_cmake_vendor.git
+    version: jazzy
+  gazebo-release/gz_math_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_math_vendor.git
+    version: jazzy
+  gazebo-release/gz_utils_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_utils_vendor.git
+    version: jazzy
+  osrf/osrf_pycommon:
+    type: git
+    url: https://github.com/osrf/osrf_pycommon.git
+    version: master
+  osrf/osrf_testing_tools_cpp:
+    type: git
+    url: https://github.com/osrf/osrf_testing_tools_cpp.git
+    version: jazzy
+  ros-perception/image_common:
+    type: git
+    url: https://github.com/ros-perception/image_common.git
+    version: jazzy
+  ros-perception/laser_geometry:
+    type: git
+    url: https://github.com/ros-perception/laser_geometry.git
+    version: jazzy
+  ros-perception/point_cloud_transport:
+    type: git
+    url: https://github.com/ros-perception/point_cloud_transport.git
+    version: jazzy
+  ros-planning/navigation_msgs:
+    type: git
+    url: https://github.com/ros-planning/navigation_msgs.git
+    version: jazzy
+  ros-tooling/keyboard_handler:
+    type: git
+    url: https://github.com/ros-tooling/keyboard_handler.git
+    version: jazzy
+  ros-tooling/libstatistics_collector:
+    type: git
+    url: https://github.com/ros-tooling/libstatistics_collector.git
+    version: jazzy
+  ros-visualization/interactive_markers:
+    type: git
+    url: https://github.com/ros-visualization/interactive_markers.git
+    version: jazzy
+  ros-visualization/python_qt_binding:
+    type: git
+    url: https://github.com/ros-visualization/python_qt_binding.git
+    version: jazzy
+  ros-visualization/qt_gui_core:
+    type: git
+    url: https://github.com/ros-visualization/qt_gui_core.git
+    version: jazzy
+  ros-visualization/rqt:
+    type: git
+    url: https://github.com/ros-visualization/rqt.git
+    version: jazzy
+  ros-visualization/rqt_action:
+    type: git
+    url: https://github.com/ros-visualization/rqt_action.git
+    version: jazzy
+  ros-visualization/rqt_bag:
+    type: git
+    url: https://github.com/ros-visualization/rqt_bag.git
+    version: jazzy
+  ros-visualization/rqt_console:
+    type: git
+    url: https://github.com/ros-visualization/rqt_console.git
+    version: jazzy
+  ros-visualization/rqt_graph:
+    type: git
+    url: https://github.com/ros-visualization/rqt_graph.git
+    version: jazzy
+  ros-visualization/rqt_msg:
+    type: git
+    url: https://github.com/ros-visualization/rqt_msg.git
+    version: jazzy
+  ros-visualization/rqt_plot:
+    type: git
+    url: https://github.com/ros-visualization/rqt_plot.git
+    version: jazzy
+  ros-visualization/rqt_publisher:
+    type: git
+    url: https://github.com/ros-visualization/rqt_publisher.git
+    version: jazzy
+  ros-visualization/rqt_py_console:
+    type: git
+    url: https://github.com/ros-visualization/rqt_py_console.git
+    version: jazzy
+  ros-visualization/rqt_reconfigure:
+    type: git
+    url: https://github.com/ros-visualization/rqt_reconfigure.git
+    version: jazzy
+  ros-visualization/rqt_service_caller:
+    type: git
+    url: https://github.com/ros-visualization/rqt_service_caller.git
+    version: jazzy
+  ros-visualization/rqt_shell:
+    type: git
+    url: https://github.com/ros-visualization/rqt_shell.git
+    version: jazzy
+  ros-visualization/rqt_srv:
+    type: git
+    url: https://github.com/ros-visualization/rqt_srv.git
+    version: jazzy
+  ros-visualization/rqt_topic:
+    type: git
+    url: https://github.com/ros-visualization/rqt_topic.git
+    version: jazzy
+  ros-visualization/tango_icons_vendor:
+    type: git
+    url: https://github.com/ros-visualization/tango_icons_vendor.git
+    version: jazzy
+  ros/class_loader:
+    type: git
+    url: https://github.com/ros/class_loader.git
+    version: jazzy
+  ros/kdl_parser:
+    type: git
+    url: https://github.com/ros/kdl_parser.git
+    version: jazzy
+  ros/pluginlib:
+    type: git
+    url: https://github.com/ros/pluginlib.git
+    version: jazzy
+  ros/resource_retriever:
+    type: git
+    url: https://github.com/ros/resource_retriever.git
+    version: jazzy
+  ros/robot_state_publisher:
+    type: git
+    url: https://github.com/ros/robot_state_publisher.git
+    version: jazzy
+  ros/ros_environment:
+    type: git
+    url: https://github.com/ros/ros_environment.git
+    version: jazzy
+  ros/ros_tutorials:
+    type: git
+    url: https://github.com/ros/ros_tutorials.git
+    version: jazzy
+  ros/urdfdom:
+    type: git
+    url: https://github.com/ros/urdfdom.git
+    version: jazzy
+  ros/urdfdom_headers:
+    type: git
+    url: https://github.com/ros/urdfdom_headers.git
+    version: jazzy
+  ros2/ament_cmake_ros:
+    type: git
+    url: https://github.com/ros2/ament_cmake_ros.git
+    version: jazzy
+  ros2/common_interfaces:
+    type: git
+    url: https://github.com/ros2/common_interfaces.git
+    version: jazzy
+  ros2/console_bridge_vendor:
+    type: git
+    url: https://github.com/ros2/console_bridge_vendor.git
+    version: jazzy
+  ros2/demos:
+    type: git
+    url: https://github.com/ros2/demos.git
+    version: jazzy
+  ros2/eigen3_cmake_module:
+    type: git
+    url: https://github.com/ros2/eigen3_cmake_module.git
+    version: jazzy
+  ros2/example_interfaces:
+    type: git
+    url: https://github.com/ros2/example_interfaces.git
+    version: jazzy
+  ros2/examples:
+    type: git
+    url: https://github.com/ros2/examples.git
+    version: jazzy
+  ros2/geometry2:
+    type: git
+    url: https://github.com/ros2/geometry2.git
+    version: jazzy
+  ros2/launch:
+    type: git
+    url: https://github.com/ros2/launch.git
+    version: jazzy
+  ros2/launch_ros:
+    type: git
+    url: https://github.com/ros2/launch_ros.git
+    version: jazzy
+  ros2/libyaml_vendor:
+    type: git
+    url: https://github.com/ros2/libyaml_vendor.git
+    version: jazzy
+  ros2/message_filters:
+    type: git
+    url: https://github.com/ros2/message_filters.git
+    version: jazzy
+  ros2/mimick_vendor:
+    type: git
+    url: https://github.com/ros2/mimick_vendor.git
+    version: jazzy
+  ros2/orocos_kdl_vendor:
+    type: git
+    url: https://github.com/ros2/orocos_kdl_vendor.git
+    version: jazzy
+  ros2/performance_test_fixture:
+    type: git
+    url: https://github.com/ros2/performance_test_fixture.git
+    version: jazzy
+  ros2/pybind11_vendor:
+    type: git
+    url: https://github.com/ros2/pybind11_vendor.git
+    version: jazzy
+  ros2/python_cmake_module:
+    type: git
+    url: https://github.com/ros2/python_cmake_module.git
+    version: jazzy
+  ros2/rcl:
+    type: git
+    url: https://github.com/ros2/rcl.git
+    version: jazzy
+  ros2/rcl_interfaces:
+    type: git
+    url: https://github.com/ros2/rcl_interfaces.git
+    version: jazzy
+  ros2/rcl_logging:
+    type: git
+    url: https://github.com/ros2/rcl_logging.git
+    version: jazzy
+  ros2/rclcpp:
+    type: git
+    url: https://github.com/ros2/rclcpp.git
+    version: jazzy
+  ros2/rclpy:
+    type: git
+    url: https://github.com/ros2/rclpy.git
+    version: jazzy
+  ros2/rcpputils:
+    type: git
+    url: https://github.com/ros2/rcpputils.git
+    version: jazzy
+  ros2/rcutils:
+    type: git
+    url: https://github.com/ros2/rcutils.git
+    version: jazzy
+  ros2/realtime_support:
+    type: git
+    url: https://github.com/ros2/realtime_support.git
+    version: jazzy
+  ros2/rmw:
+    type: git
+    url: https://github.com/ros2/rmw.git
+    version: jazzy
+  ros2/rmw_connextdds:
+    type: git
+    url: https://github.com/ros2/rmw_connextdds.git
+    version: jazzy
+  ros2/rmw_cyclonedds:
+    type: git
+    url: https://github.com/ros2/rmw_cyclonedds.git
+    version: jazzy
+  ros2/rmw_dds_common:
+    type: git
+    url: https://github.com/ros2/rmw_dds_common.git
+    version: jazzy
+  ros2/rmw_fastrtps:
+    type: git
+    url: https://github.com/ros2/rmw_fastrtps.git
+    version: jazzy
+  ros2/rmw_implementation:
+    type: git
+    url: https://github.com/ros2/rmw_implementation.git
+    version: jazzy
+  ros2/ros2_tracing:
+    type: git
+    url: https://github.com/ros2/ros2_tracing.git
+    version: jazzy
+  ros2/ros2cli:
+    type: git
+    url: https://github.com/ros2/ros2cli.git
+    version: jazzy
+  ros2/ros2cli_common_extensions:
+    type: git
+    url: https://github.com/ros2/ros2cli_common_extensions.git
+    version: jazzy
+  ros2/ros_testing:
+    type: git
+    url: https://github.com/ros2/ros_testing.git
+    version: jazzy
+  ros2/rosbag2:
+    type: git
+    url: https://github.com/ros2/rosbag2.git
+    version: jazzy
+  ros2/rosidl:
+    type: git
+    url: https://github.com/ros2/rosidl.git
+    version: jazzy
+  ros2/rosidl_core:
+    type: git
+    url: https://github.com/ros2/rosidl_core.git
+    version: jazzy
+  ros2/rosidl_dds:
+    type: git
+    url: https://github.com/ros2/rosidl_dds.git
+    version: jazzy
+  ros2/rosidl_defaults:
+    type: git
+    url: https://github.com/ros2/rosidl_defaults.git
+    version: jazzy
+  ros2/rosidl_dynamic_typesupport:
+    type: git
+    url: https://github.com/ros2/rosidl_dynamic_typesupport.git
+    version: jazzy
+  ros2/rosidl_dynamic_typesupport_fastrtps:
+    type: git
+    url: https://github.com/ros2/rosidl_dynamic_typesupport_fastrtps.git
+    version: jazzy
+  ros2/rosidl_python:
+    type: git
+    url: https://github.com/ros2/rosidl_python.git
+    version: jazzy
+  ros2/rosidl_runtime_py:
+    type: git
+    url: https://github.com/ros2/rosidl_runtime_py.git
+    version: jazzy
+  ros2/rosidl_typesupport:
+    type: git
+    url: https://github.com/ros2/rosidl_typesupport.git
+    version: jazzy
+  ros2/rosidl_typesupport_fastrtps:
+    type: git
+    url: https://github.com/ros2/rosidl_typesupport_fastrtps.git
+    version: jazzy
+  ros2/rpyutils:
+    type: git
+    url: https://github.com/ros2/rpyutils.git
+    version: jazzy
+  ros2/rviz:
+    type: git
+    url: https://github.com/ros2/rviz.git
+    version: jazzy
+  ros2/spdlog_vendor:
+    type: git
+    url: https://github.com/ros2/spdlog_vendor.git
+    version: jazzy
+  ros2/sros2:
+    type: git
+    url: https://github.com/ros2/sros2.git
+    version: jazzy
+  ros2/system_tests:
+    type: git
+    url: https://github.com/ros2/system_tests.git
+    version: jazzy
+  ros2/test_interface_files:
+    type: git
+    url: https://github.com/ros2/test_interface_files.git
+    version: jazzy
+  ros2/tinyxml2_vendor:
+    type: git
+    url: https://github.com/ros2/tinyxml2_vendor.git
+    version: jazzy
+  ros2/tlsf:
+    type: git
+    url: https://github.com/ros2/tlsf.git
+    version: jazzy
+  ros2/unique_identifier_msgs:
+    type: git
+    url: https://github.com/ros2/unique_identifier_msgs.git
+    version: jazzy
+  ros2/urdf:
+    type: git
+    url: https://github.com/ros2/urdf.git
+    version: jazzy
+  ros2/yaml_cpp_vendor:
+    type: git
+    url: https://github.com/ros2/yaml_cpp_vendor.git
+    version: jazzy
+
+###############################################################
+## Below are packages in addition to the base ros2 ros2.repos
+###############################################################
+
+# There are LOTS of compile issues caused by yaml-cpp. All ros
+# packages should be switched to yaml_cpp_vendor so we use a
+# consistent, correct version.
+#
+# To properly switch a package to yaml_cpp_vendor, see
+# https://github.com/ros-perception/image_common/blob/rolling/camera_calibration_parsers/CMakeLists.txt
+# as an example. Basically you need to find both
+#
+#   find_package(yaml_cpp_vendor REQUIRED)
+#   find_package(yaml-cpp REQUIRED)
+#
+# For jazzy and newer, the modern CMake target should be used
+# (i.e. yaml-cpp::yaml-cpp) but to support earlier distros, there
+# should be a check if that target exists, and fall back to 
+# YAML_CPP_LIBRARIES if not.
+#
+# In ament_export_dependencies, export yaml-cpp, and (optionally,
+# I think) yaml_cpp_vendor.
+
+## Common stuff we use
+##-------------------------------------
+  ros2/tinyxml_vendor:
+    type: git
+    url: https://github.com/ros2/tinyxml_vendor.git
+    version: 0.10.0
+  ros/xacro:
+    type: git
+    url: https://github.com/ros/xacro.git
+    version: ros2
+  ament/ament_black:
+    type: git
+    url: https://github.com/botsandus/ament_black.git
+    version: main
+  ros/joint_state_publisher:
+    type: git
+    url: https://github.com/ros/joint_state_publisher.git
+    version: 2.3.0
+  ros-visualization/rqt_image_view:
+    type: git
+    url: https://github.com/ros-visualization/rqt_image_view.git
+    version: jazzy
+
+## KRex packages
+##-------------------------------------
+  swri-robotics/marti_messages:
+    type: git
+    url: https://github.com/swri-robotics/marti_messages.git
+    version: ros2-devel
+  swri-robotics/marti_common:
+    type: git
+    url: https://github.com/swri-robotics/marti_common.git
+    version: ros2-devel
+  swri-robotics/gps_umd:
+    type: git
+    url: https://github.com/swri-robotics/gps_umd.git
+    version: ros2-devel
+  swri-robotics/novatel_gps_driver:
+    type: git
+    url: https://github.com/swri-robotics/novatel_gps_driver.git
+    version: ros2-devel
+
+  # This package depends on the Vimba SDK but includes the needed binary libraries in the repo
+  # so it will compile w/o the SDK installed
+  astuff/avt_vimba_camera:
+    type: git
+    url: https://github.com/astuff/avt_vimba_camera.git
+    version: ros2_master
+  pal-robotics/backward_ros:
+    type: git
+    url: https://github.com/pal-robotics/backward_ros.git
+    version: 1.0.6
+
+  ros-drivers/velodyne:
+    type: git
+    url: https://github.com/ros-drivers/velodyne.git
+    version: ros2
+
+## needed by RGSW but libpointmatcher has yaml-cpp issue
+##-------------------------------------
+  #norlab-ulaval/libnabo:
+    #type: git
+    #url: https://github.com/norlab-ulaval/libnabo.git
+    #version: 1.1.1
+  #norlab-ulaval/libpointmatcher:
+    #type: git
+    #url: https://github.com/norlab-ulaval/libpointmatcher.git
+    #version: 1.4.2
+
+## perception
+##-------------------------------------
+  ros-perception/perception_pcl:
+    type: git
+    url: https://github.com/ros-perception/perception_pcl.git
+    version: jazzy
+  ros-perception/pcl_msgs:
+    type: git
+    url: https://github.com/ros-perception/pcl_msgs.git
+    version: ros2
+  ros-perception/image_pipeline:
+    type: git
+    url: https://github.com/ros-perception/image_pipeline.git
+    version: jazzy
+  ros-perception/image_transport_plugins:
+    type: git
+    url: https://github.com/ros-perception/image_transport_plugins.git
+    version: jazzy
+  ros-perception/vision_msgs:
+    type: git
+    url: https://github.com/ros-perception/vision_msgs.git
+    version: jazzy
+  ros-perception/vision_opencv:
+    type: git
+    url: https://github.com/ros-perception/vision_opencv.git
+    version: 4.1.0
+
+## ros2 navigation - this pulls in a ton of transitive
+## dependencies, some of which have compilation issues
+##-------------------------------------
+  ros/filters:
+    type: git
+    url: https://github.com/ros/filters
+    version: 2.1.2
+  ros/angles:
+    type: git
+    url: https://github.com/ros/angles.git
+    version: ros2
+  ros-geographic-info/geographic_info:
+    type: git
+    url: https://github.com/ros-geographic-info/geographic_info.git
+    version: jazzy
+  ros/bond_core:
+    type: git
+    url: https://github.com/ros/bond_core.git
+    version: 4.1.0
+  ros/diagnostics:
+    type: git
+    url: https://github.com/ros/diagnostics.git
+    version: ros2-jazzy
+  DLu/tf_transformations:
+    type: git
+    url: https://github.com/DLu/tf_transformations.git
+    version: 1.1.0
+  cra-ros-pkg/robot_localization:
+    type: git
+    url: https://github.com/cra-ros-pkg/robot_localization.git
+    version: 3.9.0
+  ompl/ompl:
+    type: git
+    url: https://github.com/ompl/ompl.git
+    version: 1.7.0
+  BehaviorTree/BehaviorTree.CPP:
+    type: git
+    url: https://github.com/BehaviorTree/BehaviorTree.CPP.git
+    version: 4.6.0
+  SteveMacenski/slam_toolbox:
+    type: git
+    url: https://github.com/SteveMacenski/slam_toolbox.git
+    version: 2.7.4 # jazzy version has compile errors because 24.04 has newer version of ceres
+
+## nav2_bringup in navigation2 needs the turtlebot sim, which needs gz-sim.
+## Also needs joint_state_broadcaster which pulls in ros2_controllers
+  ros-planning/navigation2:
+    type: git
+    url: https://github.com/ros-navigation/navigation2.git
+    version: jazzy
+  #ros-navigation/nav2_minimal_turtlebot_simulation:
+    #type: git
+    #url: https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation.git
+    #version: jazzy
+
+## gz-sim
+## looks like it's going to be a chore to get gz-sim working on 22.04. rosdep is looking
+## for `gz_xxx_vendor` packages, but those packages/repos only came into existence in
+## 2024, so they do not support jammy/22.04. The dartsim package has compile issues, and
+## ogre_next is missing a dependency.
+  #gazebosim/ros_gz:
+    #type: git
+    #url: https://github.com/gazebosim/ros_gz.git
+    #version: jazzy
+  #rudislabs/actuator_msgs:
+    #type: git
+    #url: https://github.com/rudislabs/actuator_msgs.git
+    #version: main
+  #gazebo-release/gz_common_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_common_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_dartsim_vendor: # Could NOT find ccd (missing: CCD_INCLUDE_DIRS CCD_LIBRARIES) (Required is at least version "2.0")
+    #type: git
+    #url: https://github.com/gazebo-release/gz_dartsim_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_fuel_tools_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_fuel_tools_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_gui_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_gui_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_msgs_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_msgs_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_ogre_next_vendor: # gz_ogre_next_vendor: [libshaderc-dev] defined as "not available" for OS version [jammy]
+    #type: git
+    #url: https://github.com/gazebo-release/gz_ogre_next_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_physics_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_physics_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_plugin_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_plugin_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_rendering_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_rendering_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_tools_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_tools_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_transport_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_transport_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_sensors_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_sensors_vendor.git
+    #version: jazzy
+  #gazebo-release/gz_sim_vendor:
+    #type: git
+    #url: https://github.com/gazebo-release/gz_sim_vendor.git
+    #version: jazzy
+
+## ros2 control - this pulls in sdformat which in turn
+## pulls in gz stuff from new Gazebo
+##-------------------------------------
+  ros-controls/control_msgs:
+    type: git
+    url: https://github.com/ros-controls/control_msgs.git
+    version: jazzy
+
+  ros/sdformat_urdf:
+    type: git
+    url: https://github.com/ros/sdformat_urdf.git
+    version: jazzy
+  gazebo-release/sdformat_vendor:
+    type: git
+    url: https://github.com/gazebo-release/sdformat_vendor.git
+    version: jazzy
+  gazebo-release/gz_tools_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_tools_vendor.git
+    version: jazzy
+
+  PickNikRobotics/RSL:
+    type: git
+    url: https://github.com/PickNikRobotics/RSL.git
+    version: 1.1.0
+  PickNikRobotics/cpp_polyfills:
+    type: git
+    url: https://github.com/PickNikRobotics/cpp_polyfills.git
+    version: 1.0.2
+  # control_toolbox is sensitive to the version of this package
+  PickNikRobotics/generate_parameter_library:
+    type: git
+    url: https://github.com/PickNikRobotics/generate_parameter_library.git
+    version: 0.4.0
+  ros-drivers/ackermann_msgs:
+    type: git
+    url: https://github.com/ros-drivers/ackermann_msgs.git
+    version: ros2
+  # hardware_interfaces fails with 2.4.0 - not sure how to track down the "right" version
+  pal-robotics/pal_statistics:
+    type: git
+    url: https://github.com/pal-robotics/pal_statistics.git
+    version: 2.6.4
+  ros-controls/ros2_control_cmake:
+    type: git
+    url: https://github.com/ros-controls/ros2_control_cmake.git
+    version: master
+
+  ros-controls/ros2_control:
+    type: git
+    url: https://github.com/ros-controls/ros2_control.git
+    version: jazzy
+  ros-controls/ros2_controllers:
+    type: git
+    url: https://github.com/ros-controls/ros2_controllers.git
+    version: b9f3358d5ef048cb7b1da9201caf169585d0bf7c # commit after this broke jazzy
+    #version: jazzy
+  ros-controls/kinematics_interface:
+    type: git
+    url: https://github.com/ros-controls/kinematics_interface.git
+    version: jazzy
+  ros-controls/realtime_tools:
+    type: git
+    url: https://github.com/ros-controls/realtime_tools.git
+    version: jazzy
+  # control_toolbox can fail because it can't find generated parameter headers
+  # if the wrong version of generate_parameter_library is used
+  ros-controls/control_toolbox:
+    type: git
+    url: https://github.com/ros-controls/control_toolbox.git
+    version: jazzy

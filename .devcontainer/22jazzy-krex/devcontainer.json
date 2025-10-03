@@ -1,0 +1,15 @@
+{
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "devcontainer",
+    "workspaceFolder": "/root",
+    "extensions": [
+        "ms-python.python",
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "streetsidesoftware.code-spell-checker"
+    ],
+    "runArgs": [
+        "--gpus=all"
+    ],
+    "postStartCommand": "nvidia-smi; echo Welcome to the 22jazzy-krex devcontainer..."
+}
